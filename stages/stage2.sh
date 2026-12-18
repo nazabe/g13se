@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 
 if [ "$#" -ne 2 ]; then
     echo "[!] Incorrect arguments!"
@@ -27,7 +28,7 @@ fi
 
 # Resize vendor_a to ensure enough space for modifications (Camelia Brightness Fix)
 echo "[⚙️] Resizing vendor_a.img to ensure free space..."
-e2fsck -f "${UNPACKED_DIR}/vendor_a.img" -y
+e2fsck -f "${UNPACKED_DIR}/vendor_a.img" -y || [ $? -le 1 ]
 resize2fs "${UNPACKED_DIR}/vendor_a.img" $(($(du -m "${UNPACKED_DIR}/vendor_a.img" | cut -f1) + 1))M
 
 for dir in "${MNT_PARTITIONS[@]}"; do
@@ -57,8 +58,8 @@ echo " "
 # ./scripts/fonts/fonts.sh $MNT_BASE 
 # ./scripts/brightness_fix/brightness_fix.sh $MNT_BASE
 
-./scripts/signature_spoof/signature_spoof.sh $MNT_BASE
-# ./scripts/microg/microg.sh $MNT_BASE
-
+sync
+for dir in "${MNT_PARTITIONS[@]}"; do
+    sudo umount "${MNT_BASE}/${dir}"
+done
 echo "All images unmounted"
-sudo umount ${MNT_BASE}/*

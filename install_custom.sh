@@ -1,8 +1,14 @@
 #!/bin/bash
+set -euo pipefail
 # FIRMWARE_DIR="$1"  # directorio con vbmeta imgs del stock
 DIR="unpacked"
 
 echo "Custom G13SE ROM Installer"
+
+if [ ! -f "$DIR/super_custom.img" ]; then
+    echo "super_custom.img not found"
+    exit 1
+fi
 
 # img2simg unpacked/product_a.img unpacked/product_a_sparse.img
 # img2simg unpacked/system_a.img unpacked/system_a_sparse.img

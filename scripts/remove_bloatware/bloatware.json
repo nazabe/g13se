@@ -43,7 +43,7 @@
     {
       "path": "priv-app/GooglePartnerSetup",
       "description": "",
-      "remove": true
+      "remove": false
     },
     {
       "path": "priv-app/AndroidAutoStub",
@@ -53,12 +53,12 @@
     {
       "path": "priv-app/AndroidSystemIntelligence",
       "description": "An app that enables smart and personalized features on your Android phone using machine learning and Private Compute Core",
-      "remove": true
+      "remove": false
     },
     {
       "path": "priv-app/GoogleRestore",
       "description": "",
-      "remove": true
+      "remove": false
     },
     {
       "path": "priv-app/Turbo",
@@ -138,7 +138,7 @@
     {
       "path": "priv-app/GoogleOneTimeInitializer",
       "description": "Google one-time device setup initializer — safe to remove post-setup",
-      "remove": true
+      "remove": false
     },
     {
       "path": "app/MtkWallpaperPicker",
@@ -148,7 +148,7 @@
     {
       "path": "priv-app/ConfigUpdater",
       "description": "",
-      "remove": true
+      "remove": false
     },
     {
       "path": "app/CalendarGoogle",
@@ -198,7 +198,7 @@
     {
       "path": "priv-app/PrivateComputeServices",
       "description": "Google on-device ML telemetry service",
-      "remove": true
+      "remove": false
     },
     {
       "path": "priv-app/OrangeManualSelector",
@@ -217,8 +217,8 @@
     },
     {
       "path": "app/LatinImeGoogle",
-      "description": "TODO: Gboard — Replaced with OpenBoard, HeliBoard doesn't work by default",
-      "remove": true
+      "description": "NOTE: Stock keyboard kept (Gboard)",
+      "remove": false
     },
     {
       "path": "overlay/CellbroadcastGoogleUIResOverlay",
@@ -393,8 +393,8 @@
     },
     {
       "path": "priv-app/GmsCore",
-      "description": "NOTE: Removed, use MicroG",
-      "remove": true
+      "description": "NOTE: Kept for GMS compatibility",
+      "remove": false
     },
     {
       "path": "app/CalculatorGoogle",
@@ -432,11 +432,6 @@
       "remove": false
     },
     {
-      "path": "priv-app/AndroidSettingsIntelligence",
-      "description": "NOTE: If you remove it, you will lose the search in the settings (tested)",
-      "remove": false
-    },
-    {
       "path": "priv-app/SettingsIntelligence",
       "description": "NOTE: If you remove it, you will lose the search in the settings (tested)",
       "remove": false
@@ -452,7 +447,7 @@
       "remove": false
     },
     {
-      "path": "app/ImsServiceEntitlement",
+      "path": "priv-app/ImsServiceEntitlement",
       "description": "NOTE: Not remove, system software for carrier services (VoLTE/VoWiFi/RCS) (not tested)",
       "remove": false
     },
@@ -462,7 +457,7 @@
       "remove": false
     },
     {
-      "path": "app/GoogleDialer",
+      "path": "priv-app/GoogleDialer",
       "description": "NOTE: To access settings like Netstat/LTE only, you'll need to use it (safe to remove, not tested)",
       "remove": false
     }
@@ -549,7 +544,7 @@
     {
       "path": "system/priv-app/UserDictionaryProvider",
       "description": "NOTE: Stores your custom words and text shortcuts for the keyboard (not tested)",
-      "remove": true
+      "remove": false
     },
     {
       "path": "system/priv-app/BluetoothMidiService",
@@ -608,7 +603,7 @@
     {
       "path": "system/app/MotoSignatureApp",
       "description": "",
-      "remove": true
+      "remove": false
     },
     {
       "path": "system/app/ARCore",
@@ -698,7 +693,7 @@
     {
       "path": "system/priv-app/ManagedProvisioning",
       "description": "",
-      "remove": true
+      "remove": false
     },
     {
       "path": "system/priv-app/ONS",
@@ -783,7 +778,7 @@
     {
       "path": "system/priv-app/SoundPicker",
       "description": "Stock ringtone picker",
-      "remove": true
+      "remove": false
     },
     {
       "path": "system/priv-app/Stk1",
@@ -814,8 +809,8 @@
   "system_ext_a": [
     {
       "path": "priv-app/GoogleServicesFramework",
-      "description": "NOTE: Removed, MicroG GSF replacement is confirmed working",
-      "remove": true
+      "description": "NOTE: Kept for GMS compatibility",
+      "remove": false
     },
     {
       "path": "priv-app/MtkGbaService",

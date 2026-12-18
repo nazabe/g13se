@@ -1,0 +1,244 @@
+Custom G13SE ROM Builder based on Stock
+[⚙️] Proceeding to stage 1
+[STAGE 1] Converting a sparse image to raw
+[STAGE 1] Unpacking super raw image
+/usr/local/bin/lpunpack:540: SyntaxWarning: 'return' in a 'finally' block
+  return result
+Extracting partition [product_a] .... [ok]
+Extracting partition [product_b] .... [ok]
+Extracting partition [system_a] .... [ok]
+Extracting partition [system_b] .... [ok]
+Extracting partition [system_ext_a] .... [ok]
+Extracting partition [system_ext_b] .... [ok]
+Extracting partition [vendor_a] .... [ok]
+Extracting partition [vendor_b] .... [ok]
+[STAGE 1] Super image unpacking successful
+[⚙️] Proceeding to stage 2
+[+] Directory unpacked/mnt created
+[⚙️] Resizing vendor_a.img to ensure free space...
+e2fsck 1.47.2 (1-Jan-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 3A: Optimizing directories
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+
+vendor: ***** FILE SYSTEM WAS MODIFIED *****
+vendor: 2785/2800 files (2.0% non-contiguous), 227898/228590 blocks
+resize2fs 1.47.2 (1-Jan-2025)
+Resizing the filesystem on unpacked/vendor_a.img to 232704 (4k) blocks.
+The filesystem on unpacked/vendor_a.img is now 232704 (4k) blocks long.
+
+[+] Directory system_a created
+[STAGE 2] system_a partition mounted
+[+] Directory product_a created
+[STAGE 2] product_a partition mounted
+[+] Directory system_ext_a created
+[STAGE 2] system_ext_a partition mounted
+[+] Directory vendor_a created
+[STAGE 2] vendor_a partition mounted
+ 
+[-] - Removed
+[+] - Added
+[=] - Modified
+ 
+[-] unpacked/mnt/product_a/priv-app/OrangeAppCenter
+[-] unpacked/mnt/product_a/priv-app/MotoHelpfeedback
+[-] unpacked/mnt/product_a/priv-app/MotorolaIgniteAgent
+[-] unpacked/mnt/product_a/priv-app/GameMode
+[-] unpacked/mnt/product_a/priv-app/AmericaMovilIgniteAgent
+[-] unpacked/mnt/product_a/priv-app/MobileApplicationsManager
+[-] unpacked/mnt/product_a/priv-app/PayJoyAccess
+[-] unpacked/mnt/product_a/priv-app/FamilyLinkParentalControls
+[-] unpacked/mnt/product_a/priv-app/AndroidAutoStub
+[-] unpacked/mnt/product_a/priv-app/Turbo
+[-] unpacked/mnt/product_a/priv-app/Velvet
+[-] unpacked/mnt/product_a/app/YouTube
+[-] unpacked/mnt/product_a/app/Meet
+[-] unpacked/mnt/product_a/app/YTMusic
+[-] unpacked/mnt/product_a/app/com.google.mainline.adservices
+[-] unpacked/mnt/product_a/app/com.google.mainline.telemetry
+[-] unpacked/mnt/product_a/app/Drive
+[-] unpacked/mnt/product_a/app/Gmail2
+[-] unpacked/mnt/product_a/app/Maps
+[-] unpacked/mnt/product_a/app/PlayAutoInstallConfig
+[-] unpacked/mnt/product_a/app/Chrome
+[-] unpacked/mnt/product_a/app/GoogleLocationHistory
+[-] unpacked/mnt/product_a/app/Photos
+[-] unpacked/mnt/product_a/app/Videos
+[-] unpacked/mnt/product_a/app/MtkWallpaperPicker
+[-] unpacked/mnt/product_a/app/CalendarGoogle
+[-] unpacked/mnt/product_a/app/GoogleContacts
+[-] unpacked/mnt/product_a/app/Keep
+[-] unpacked/mnt/product_a/app/SpeechServicesByGoogle
+[-] unpacked/mnt/product_a/app/SwitchAccess
+[-] unpacked/mnt/product_a/app/talkback
+[-] unpacked/mnt/product_a/priv-app/AssistantShell
+[-] unpacked/mnt/product_a/priv-app/FilesGoogle
+[-] unpacked/mnt/product_a/priv-app/PersonalSafety
+[-] unpacked/mnt/product_a/priv-app/OrangeManualSelector
+[-] unpacked/mnt/product_a/priv-app/SearchSelector
+[-] unpacked/mnt/product_a/app/MDIP
+[-] unpacked/mnt/product_a/overlay/CellbroadcastGoogleUIResOverlay
+[-] unpacked/mnt/product_a/overlay/CellbroadcastServiceResOverlay
+[-] unpacked/mnt/product_a/priv-app/CrossDeviceServices
+[-] unpacked/mnt/product_a/priv-app/Wellbeing
+[-] unpacked/mnt/product_a/etc/permissions/com.motorola.gamemode.xml
+[-] unpacked/mnt/product_a/etc/permissions/com.motorola.help.xml
+[-] unpacked/mnt/product_a/etc/permissions/com.motorola.software.odm1.game_mode.xml
+[-] unpacked/mnt/product_a/etc/permissions/com.motorola.timeweatherwidget.xml
+[-] unpacked/mnt/product_a/etc/permissions/com.payjoy.access.xml
+[-] unpacked/mnt/product_a/etc/permissions/feature-com.taboola.ody.xml
+[-] unpacked/mnt/product_a/etc/permissions/permission_ignite_com.inmobi.installer.xml
+[-] unpacked/mnt/product_a/etc/permissions/privapp-permissions-com.motorola.gamemode.xml
+[-] unpacked/mnt/product_a/etc/permissions/privapp-permissions-com.motorola.help.xml
+[-] unpacked/mnt/product_a/etc/permissions/privapp-permissions-com.taboola.ody.xml
+[-] unpacked/mnt/product_a/etc/permissions/privapp-permissions-orange.xml
+[-] unpacked/mnt/product_a/etc/default-permissions/default-permission-com.motorola.timeweatherwidget.xml
+[-] unpacked/mnt/product_a/etc/default-permissions/default-permissions-com.motorola.gamemode.xml
+[-] unpacked/mnt/product_a/etc/default-permissions/pregranted-notification-permission-glance.xml
+[-] unpacked/mnt/product_a/etc/default-permissions/pregranted-notification-permission-orange.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/bugreport-whitelist-com.motorola.help.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/eea_v2_search_chrome.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/hiddenapi-whitelist-com.motorola.gamemode.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/hiddenapi-whitelist-com.motorola.help.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/hiddenapi-whitelist-com.motorola.timeweatherwidget.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/personal_safety.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/shortcut-com.motorola.gamemode.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/sysconfig-orange.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/wellbeing.xml
+[-] unpacked/mnt/product_a/etc/sysconfig/whitelist_com.inmobi.installer.xml
+[-] unpacked/mnt/product_a/app/NonFrameworkLbs
+[-] unpacked/mnt/system_a/system/app/CertInstaller
+[-] unpacked/mnt/system_a/system/app/MtkPrivacyPolicy
+[-] unpacked/mnt/system_a/system/app/PacProcessor
+[-] unpacked/mnt/system_a/system/app/SecureElement
+[?] Not found (skipping): unpacked/mnt/system_a/system/app/SecureElement
+[-] unpacked/mnt/system_a/system/priv-app/BackupRestoreConfirmation
+[-] unpacked/mnt/system_a/system/priv-app/BuiltInPrintService
+[-] unpacked/mnt/system_a/system/priv-app/CallLogBackup
+[?] Not found (skipping): unpacked/mnt/system_a/system/priv-app/BackupRestoreConfirmation
+[-] unpacked/mnt/system_a/system/priv-app/DynamicSystemInstallationService
+[-] unpacked/mnt/system_a/system/priv-app/LocalTransport
+[?] Not found (skipping): unpacked/mnt/system_a/system/priv-app/BluetoothMidiService
+[-] unpacked/mnt/system_a/system/etc/permissions/com.motorola.ccc.ota.xml
+[-] unpacked/mnt/system_a/system/priv-app/MtkCalendarProvider
+[-] unpacked/mnt/system_a/system/app/PrintSpooler
+[-] unpacked/mnt/system_a/system/app/HTMLViewer
+[-] unpacked/mnt/system_a/system/app/CompanionDeviceManager
+[-] unpacked/mnt/system_a/system/app/facebook_appmanager
+[-] unpacked/mnt/system_a/system/app/MotoWidget
+[-] unpacked/mnt/system_a/system/app/WallpaperBackup
+[-] unpacked/mnt/system_a/system/app/BasicDreams
+[-] unpacked/mnt/system_a/system/app/ARCore
+[-] unpacked/mnt/system_a/system/priv-app/LiveWallpapersPicker
+[-] unpacked/mnt/system_a/system/priv-app/LenovoID
+[-] unpacked/mnt/system_a/system/priv-app/facebook_installer
+[-] unpacked/mnt/system_a/system/priv-app/facebook_services
+[-] unpacked/mnt/system_a/system/priv-app/TaboolaOdy
+[-] unpacked/mnt/system_a/system/priv-app/PartnerBookmarksProvider
+[-] unpacked/mnt/system_a/system/priv-app/GlanceMotorola
+[-] unpacked/mnt/system_a/system/priv-app/Telcel
+[-] unpacked/mnt/system_a/system/priv-app/BRApps
+[-] unpacked/mnt/system_a/system/priv-app/ChromeHomePageProviderMoto
+[-] unpacked/mnt/system_a/system/priv-app/3c_ota
+[-] unpacked/mnt/system_a/system/priv-app/Claro
+[-] unpacked/mnt/system_a/system/priv-app/ClaroStub
+[-] unpacked/mnt/system_a/system/priv-app/SysDLL
+[-] unpacked/mnt/system_a/system/priv-app/IronSource
+[-] unpacked/mnt/system_a/system/priv-app/GuideMe
+[-] unpacked/mnt/system_a/system/priv-app/ONS
+[-] unpacked/mnt/system_a/system/preinstall/facebook
+[-] unpacked/mnt/system_a/system/preinstall/instagram
+[-] unpacked/mnt/system_a/system/preinstall/MotoSpaces
+[-] unpacked/mnt/system_a/system/app/EasterEgg
+[-] unpacked/mnt/system_a/system/app/Traceur
+[-] unpacked/mnt/system_a/system/app/GooglePrintRecommendationService
+[-] unpacked/mnt/system_a/system/app/SimAppDialog
+[-] unpacked/mnt/system_a/system/app/NfcNci
+[-] unpacked/mnt/system_a/system/app/BookmarkProvider
+[-] unpacked/mnt/system_a/system/priv-app/CQATest
+[-] unpacked/mnt/system_a/system/priv-app/FpcTest
+[-] unpacked/mnt/system_a/system/priv-app/GFTest
+[-] unpacked/mnt/system_a/system/priv-app/InlineSampleAutomate
+[-] unpacked/mnt/system_a/system/priv-app/MusicFX
+[-] unpacked/mnt/system_a/system/priv-app/CellBroadcastLegacyApp
+[-] unpacked/mnt/system_a/system/priv-app/Stk1
+[-] unpacked/mnt/system_a/system/priv-app/TagGoogle
+[-] unpacked/mnt/system_a/system/priv-app/ShutdownAfterScreenOff10MinutesService
+[-] unpacked/mnt/system_a/system/priv-app/Messages
+[-] unpacked/mnt/system_a/system/etc/permissions/privapp-permissions-com.google.android.apps.messaging.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/afw-com.inmobi.installer.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/com.android.emergency.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/privapp-permissions-com.motorola.demo.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/privapp-permissions-com.motorola.motocare.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/privapp-permissions-com.motorola.paks.xml
+[-] unpacked/mnt/system_ext_a/etc/default-permissions/default-permission-com.motorola.ccc.notification.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/privapp-permissions-com.motorola.ccc.notification.xml
+[-] unpacked/mnt/system_ext_a/etc/permissions/privapp-permissions-com.motorola.ccc.devicemanagement.xml
+[-] unpacked/mnt/system_ext_a/etc/sysconfig/com.motorola.ccc.notification.xml
+[-] unpacked/mnt/system_ext_a/etc/sysconfig/com.motorola.ccc.devicemanagement.xml
+[-] unpacked/mnt/system_ext_a/etc/sysconfig/hiddenapi-whitelist-com.motorola.ccc.mainplm.xml
+[-] unpacked/mnt/system_ext_a/priv-app/LPPeService
+[-] unpacked/mnt/system_ext_a/priv-app/ModemStatsService
+[-] unpacked/mnt/system_ext_a/priv-app/DeviceManagement
+[-] unpacked/mnt/system_ext_a/priv-app/PAKS
+[-] unpacked/mnt/system_ext_a/priv-app/PaksNotification
+[-] unpacked/mnt/system_ext_a/priv-app/DemoMode
+[-] unpacked/mnt/system_ext_a/priv-app/GoogleFeedback
+[-] unpacked/mnt/system_ext_a/priv-app/MotoLiveWallpaper3
+[-] unpacked/mnt/system_ext_a/priv-app/MotoCare
+[-] unpacked/mnt/system_ext_a/priv-app/VoiceUnlock
+[-] unpacked/mnt/system_ext_a/priv-app/VoiceCommand
+[-] unpacked/mnt/system_ext_a/priv-app/MotoNotification
+[-] unpacked/mnt/system_ext_a/app/OraeuIntegration
+[-] unpacked/mnt/system_ext_a/app/TelcelIntegration
+[-] unpacked/mnt/system_ext_a/app/ClaroIntegration
+[-] unpacked/mnt/system_ext_a/priv-app/DolbySound
+[-] unpacked/mnt/system_ext_a/priv-app/AccessibilityMenu
+[-] unpacked/mnt/system_ext_a/priv-app/EmergencyInfoGms
+[-] unpacked/mnt/system_ext_a/priv-app/FMRadio
+[-] unpacked/mnt/system_ext_a/priv-app/QuickAccessWallet
+[-] unpacked/mnt/system_ext_a/priv-app/daxService
+[-] unpacked/mnt/system_ext_a/app/DebugLoggerUI
+[-] unpacked/mnt/system_ext_a/app/BatteryWarning
+[-] unpacked/mnt/system_ext_a/priv-app/Omacp
+[-] unpacked/mnt/system_ext_a/app/3c_main
+[-] unpacked/mnt/system_ext_a/app/GmsEEAType4cIntegration
+[-] unpacked/mnt/system_ext_a/app/DefaultIntegration
+[-] unpacked/mnt/system_ext_a/app/MiraVision
+[-] unpacked/mnt/system_a/system/etc/sysconfig/facebook-hiddenapi-package-allowlist.xml
+[-] unpacked/mnt/system_a/system/etc/sysconfig/hiddenapi-moto-ota-package-whitelist.xml
+[-] unpacked/mnt/system_a/system/etc/sysconfig/hiddenapi-whitelist-com.motorola.brapps.xml
+[-] unpacked/mnt/system_a/system/etc/enable-disable-packages/enable-disable-com.motorola.brapps.xml
+[-] unpacked/mnt/system_a/system/etc/default-permissions/com.motorola.ccc.ota_notif.xml
+[-] unpacked/mnt/system_a/system/etc/default-permissions/default-permissions-meta.xml
+[-] unpacked/mnt/system_a/system/etc/default-permissions/default-permissions-ironsource.xml
+[-] unpacked/mnt/system_a/system/etc/init/facebook-appmanager.rc
+[-] unpacked/mnt/system_ext_a/etc/init/init.spotifyprops.rc
+[=] Writing an empty config to unpacked/mnt/system_a/system/etc/sysconfig/enable-disable-preload-apps.xml
+[=] Writing an empty config to unpacked/mnt/system_a/system/etc/appmanager.conf
+[+] Adding prop 'persist.camera.HAL3.enabled=1'
+[+] Adding prop 'persist.camera.privapp.list=org.codeaurora.snapcam'
+[+] Adding prop 'media.camera.ts.monotonic=1'
+[+] Adding prop 'persist.camera.gyro.android=4'
+[+] Adding prop 'persist.camera.eis.enable=1'
+[+] Adding prop 'persist.camera.is_type=4'
+[+] Adding prop 'ro.surface_flinger.use_content_detection_for_refresh_rate=false'
+[+] Adding prop 'ro.surface_flinger.set_frame_rate_multiple_threshold=0'
+[+] Adding prop 'ro.surface_flinger.enable_frame_rate_override=true'
+[*] Instalando APKs en la ROM...
+[=] Instalando Quik en product_a/app...
+[i] 1 APK(s) instalados en product_a/app
+[~] No hay APKs en product_a/priv-app, saltando...
+[i] Instalación de APKs completada
+All images unmounted
+12-18 14:48:26.507 647984 647984 I lpmake  : builder.cpp:1093 [liblp] Partition product_a will resize from 0 bytes to 2818850816 bytes
+12-18 14:48:26.507 647984 647984 I lpmake  : builder.cpp:1093 [liblp] Partition system_a will resize from 0 bytes to 2007613440 bytes
+12-18 14:48:26.507 647984 647984 I lpmake  : builder.cpp:1093 [liblp] Partition system_ext_a will resize from 0 bytes to 898002944 bytes
+12-18 14:48:26.507 647984 647984 I lpmake  : builder.cpp:1093 [liblp] Partition vendor_a will resize from 0 bytes to 953155584 bytes
+Invalid sparse file format at header magic
+Invalid sparse file format at header magic
+Invalid sparse file format at header magic
+Invalid sparse file format at header magic
